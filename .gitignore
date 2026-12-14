@@ -1,0 +1,14 @@
+# Headless Edge profile created by the build (browser cache/cookies - never commit)
+edgeprof/
+
+# Build outputs (regenerate with build.ps1 / build.sh)
+out.pdf
+out.png
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.tmp
+*~
